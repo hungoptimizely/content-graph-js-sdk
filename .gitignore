@@ -3,3 +3,5 @@
 **/*/obj
 **/*/node_modules
 **/*/App_Data/blobs
+config.bat
+node_modules
